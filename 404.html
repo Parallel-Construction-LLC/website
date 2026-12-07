@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page Not Found | Parallel Construction</title>
+<meta name="claude:search" content="A construction-themed 404 error page for a small contracting company. A traffic cone and caution tape tell visitors the page they wanted isn't here, with a button back home. White page, black text, orange accents and a blackletter wordmark. Like a job site under construction.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly crew sign on a closed-off job site
+   IDEA: a roped-off work zone — caution tape and a cone
+   PICTURE: a big orange traffic cone with "404" on the tape
+   COLOUR and TYPE: white, black, logo orange #E8890C; UnifrakturCook + Montserrat
+   LAYOUT: tape across top and bottom, wordmark, cone, message, button */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#111;--mute:#4a4f55;--or:#E8890C}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Montserrat,system-ui,sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+.tape{height:34px;background:repeating-linear-gradient(-45deg,var(--or) 0 22px,#111 22px 44px);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tape span{background:var(--or);color:#111;font-weight:800;font-size:13px;padding:2px 14px;white-space:nowrap}
+main{flex:1;display:grid;place-items:center;text-align:center;padding:32px 16px}
+.logo{display:inline-flex;flex-direction:column;line-height:1;text-decoration:none;color:var(--ink);margin-bottom:20px}
+.logo .bl{font-family:UnifrakturCook,serif;font-size:40px}.logo .bl i{font-style:normal;color:var(--or)}
+.logo .sub{font-weight:800;font-size:12px;margin-top:3px}
+svg{width:min(240px,60vw);height:auto;display:block;margin:0 auto 18px}
+.cone{transform-origin:50% 100%;animation:wob 2.4s ease-in-out infinite}
+@keyframes wob{0%,100%{transform:rotate(0)}50%{transform:rotate(-3deg)}}
+h1{font-weight:800;font-size:clamp(30px,5vw,46px);line-height:1.05;text-wrap:balance;margin:0 0 12px}
+p{color:var(--mute);max-width:40ch;margin:0 auto 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;background:#111;color:#fff}
+.btn.alt{background:transparent;color:#111;border:2px solid #111}
+.btn:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+footer{text-align:center;font-size:14px;color:var(--mute);padding:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="tape" aria-hidden="true"><span>CAUTION · WORK ZONE · CAUTION · WORK ZONE</span></div>
+<main>
+  <div>
+    <a class="logo" href="/" aria-label="Parallel Construction LLC home"><span class="bl">Para<i>ll</i>el</span><span class="sub">CONSTRUCTION LLC</span></a>
+    <svg viewBox="0 0 240 230" role="img" aria-label="Orange traffic cone marked 404">
+      <ellipse cx="120" cy="218" rx="100" ry="10" fill="#111" opacity=".12"/>
+      <g class="cone">
+        <rect x="30" y="196" width="180" height="18" rx="4" fill="#111"/>
+        <path d="M104 14h32l52 182H52z" fill="#E8890C"/>
+        <path d="M104 14h12L84 196H52z" fill="#fff" opacity=".18"/>
+        <path d="M93 60h54l10 36H83z" fill="#fff"/>
+        <path d="M76 120h88l10 36H66z" fill="#fff"/>
+        <text x="120" y="145" text-anchor="middle" font-family="Montserrat,sans-serif" font-weight="800" font-size="26" fill="#111">404</text>
+      </g>
+    </svg>
+    <h1>This page is still under construction.</h1>
+    <p>Looks like the page you wanted isn't built yet, or it moved. Let's get you back on solid ground.</p>
+    <div class="btns"><a class="btn" href="/">Back to home</a><a class="btn alt" href="/#contact">Get a free quote</a></div>
+  </div>
+</main>
+<div class="tape" aria-hidden="true"><span>CAUTION · WORK ZONE · CAUTION · WORK ZONE</span></div>
+<footer>© 2026 Parallel Construction LLC</footer>
+</body>
+</html>
