@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="product">
+<meta property="og:title" content="Redtail Court Craft: Court isn't magic. It's a system.">
+<meta property="og:description" content="Learn how a lawsuit really works, step by step. 10 straight-talk lessons plus a Case File tool. $97.">
+<meta property="og:url" content="https://redtail.parallelconstructionllc.com/court-craft/">
+<meta property="og:image" content="https://redtail.parallelconstructionllc.com/court-craft/redtail-court-craft-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://redtail.parallelconstructionllc.com/court-craft/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#070b0a">
+<title>Redtail Court Craft</title>
+<meta name="description" content="Learn how a lawsuit really works, step by step. 10 straight-talk lessons plus a Case File tool. $97.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: straight talk, a brother who's been through it
+   IDEA: a terminal screen decoding the court system
+   PICTURE: the cyber-fox cover, large
+   COLOUR and TYPE: deep night green, fox orange, code green; Archivo + JetBrains Mono
+   LAYOUT: cover + offer up top, then what's inside, then the buy box again */
+:root{--bg:#070b0a;--panel:#0f1714;--ink:#eef3ef;--soft:#a8b7af;--fox:#ff6b3d;--code:#3cff8a;--line:#1f2d28}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,72px) max(5vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}}
+.hero img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px var(--line)}
+.tag{font:14px "JetBrains Mono",monospace;color:var(--code);margin:0 0 10px}
+h1{font-size:clamp(36px,6vw,54px);line-height:1.04;margin:0 0 14px;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 16px;font-weight:800}
+p{margin:0 0 14px;max-width:62ch}
+.soft{color:var(--soft)}
+.price{font-size:44px;font-weight:800;margin:8px 0 4px}
+.price small{font-size:17px;color:var(--soft);font-weight:400}
+a.buy{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:12px;background:var(--fox);color:#fff;font-weight:800;font-size:18px;text-decoration:none;margin-top:10px}
+a.buy:hover{filter:brightness(1.08)}
+a.buy:focus-visible,a.alt:focus-visible{outline:3px solid var(--code);outline-offset:3px}
+.lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;list-style:none;padding:0;margin:0}
+.lessons li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.lessons b{display:block}
+.lessons span{color:var(--soft);font-size:15px}
+.lessons i{font:normal 13px "JetBrains Mono",monospace;color:var(--code)}
+.tool{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,36px)}
+@media(max-width:760px){.tool{grid-template-columns:minmax(0,1fr)}}
+.chain{font:15px/1.9 "JetBrains Mono",monospace;color:var(--soft);background:var(--bg);border-radius:12px;padding:16px;border:1px solid var(--line)}
+.chain .ok{color:var(--code)}.chain .bad{color:var(--fox)}
+.box{text-align:center;border:1.5px solid var(--fox);border-radius:18px;padding:clamp(24px,4vw,44px)}
+.box p{margin-inline:auto}
+a.alt{color:var(--code)}
+
+/* ===== Shared header + footer (same on every MindOnesBusiness site) ===== */
+.mob-header { position: sticky; top: 0; z-index: 60; background: rgba(21,44,40,.96); border-bottom: 1px solid rgba(183,155,98,.35); backdrop-filter: blur(8px); }
+.mob-nav { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; width: min(1180px, 100% - 32px); margin-inline: auto; min-height: 68px; }
+.mob-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
+.mob-mark { width: 36px; height: 36px; border-radius: 50%; }
+.mob-word { height: 34px; width: auto; }
+.mob-menu { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 2px; }
+.mob-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; color: #F3EFE5; font-weight: 700; font-size: .98rem; text-decoration: none; border-radius: 8px; white-space: nowrap; }
+.mob-link:hover { color: #B79B62; }
+.mob-link[aria-current="page"] { color: #B79B62; box-shadow: inset 0 -2px 0 #B79B62; border-radius: 0; }
+.mob-soon { margin-left: 6px; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: #B79B62; border: 1px solid #B79B62; border-radius: 999px; padding: 1px 6px; }
+.mob-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-left: 8px; padding: 0 20px; border-radius: 999px; background: #B79B62; color: #202423; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.mob-cta:hover { background: #F3EFE5; color: #202423; }
+.mob-link:focus-visible, .mob-cta:focus-visible, .mob-toggle:focus-visible, .mob-brand:focus-visible, .mob-foot-links a:focus-visible { outline: 3px solid #F3EFE5; outline-offset: 3px; }
+.mob-toggle { display: none; }
+@media (max-width: 1240px) {
+  .mob-toggle { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 48px; height: 48px; padding: 0 12px; background: transparent; border: 1px solid #B79B62; border-radius: 12px; cursor: pointer; }
+  .mob-toggle span { display: block; height: 2px; background: #F3EFE5; border-radius: 2px; transition: transform .2s, opacity .2s; }
+  .mob-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .mob-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .mob-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mob-menu { display: none; position: absolute; top: 100%; left: -16px; right: -16px; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 18px; background: #152C28; border-bottom: 1px solid rgba(183,155,98,.35); box-shadow: 0 16px 30px rgba(0,0,0,.45); }
+  .mob-menu.open { display: flex; }
+  .mob-menu li { width: 100%; }
+  .mob-link { display: flex; width: 100%; min-height: 50px; font-size: 1.05rem; border-bottom: 1px solid rgba(243,239,229,.12); border-radius: 0; }
+  .mob-link[aria-current="page"] { box-shadow: inset 3px 0 0 #B79B62; padding-left: 14px; }
+  .mob-cta { display: flex; width: 100%; margin: 12px 0 0; min-height: 50px; }
+}
+@media (max-width: 380px) { .mob-word { height: 28px; } .mob-mark { display: none; } }
+.mob-footer { background: #202423; border-top: 1px solid rgba(183,155,98,.35); padding: 36px 0 30px; color: #F3EFE5; text-align: center; }
+.mob-foot-wrap { width: min(1120px, 100% - 32px); margin-inline: auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.mob-foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.mob-foot-links a { display: inline-flex; align-items: center; min-height: 44px; color: #B79B62; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.mob-foot-links a:hover { color: #F3EFE5; }
+.mob-note, .mob-copy { margin: 0; font-size: .92rem; color: #d6d0c3; }
+@media (prefers-reduced-motion: reduce) { .mob-toggle span { transition: none; } }
+
+/* Shared MOB header + footer, Redtail skin */
+body.redtail .mob-header{background:rgba(7,11,10,.94);border-bottom-color:rgba(255,107,61,.45)}
+body.redtail .mob-link[aria-current="page"],body.redtail .mob-link:hover{color:#ff8a63}
+body.redtail .mob-link[aria-current="page"]{box-shadow:inset 0 -2px 0 #ff6b3d}
+body.redtail .mob-cta{background:linear-gradient(135deg,#ff6b3d,#F7931A);color:#070b0a}
+body.redtail .mob-cta:hover{background:#eef3ef}
+body.redtail .mob-toggle{border-color:#ff6b3d}
+body.redtail .mob-footer{background:#050807;border-top-color:rgba(255,107,61,.45);padding:36px 0 30px;font-size:inherit}
+body.redtail .mob-foot-links a{color:#ff8a63}
+body.redtail .mob-footer p{max-width:none}
+@media (max-width:1240px){body.redtail .mob-menu{background:#070b0a;border-bottom-color:rgba(255,107,61,.45)}body.redtail .mob-link[aria-current="page"]{box-shadow:inset 3px 0 0 #ff6b3d}}
+.mob-skip{position:absolute;left:-999px;top:8px;background:#ff6b3d;color:#070b0a;padding:.6rem 1rem;border-radius:8px;font-weight:800;z-index:99}.mob-skip:focus{left:8px}
+.cc-foot{font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+</style>
+<style>
+/* Redtail header + footer (replaces the shared MOB header + footer) */
+.rt-top{position:sticky;top:0;z-index:60;background:rgba(13,16,22,.94);border-bottom:1px solid rgba(232,86,42,.45);backdrop-filter:blur(8px)}
+.rt-top .rt-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;width:min(1120px,100% - 32px);margin-inline:auto;min-height:64px}
+.rt-brand{display:flex;align-items:center;gap:10px;font-family:"Orbitron","Arial Black",system-ui,sans-serif;font-weight:900;font-size:1.1rem;letter-spacing:.08em;color:#F3EFE5;text-decoration:none}
+.rt-brand b{color:#E8562A}.rt-brand img{width:32px;height:32px}
+.rt-top ul{display:flex;flex-wrap:wrap;gap:0 18px;list-style:none;margin:0;padding:0}
+.rt-top ul a{display:inline-flex;align-items:center;min-height:44px;color:#F3EFE5;font-weight:700;text-decoration:none;font-size:.95rem}
+.rt-top ul a:hover{color:#F47A3A}
+.rt-foot{background:#090b10;border-top:1px solid rgba(232,86,42,.45);padding:2.2rem 16px;text-align:center;color:#b9bfcc;font-size:.92rem}
+.rt-foot ul{list-style:none;margin:0 0 .6rem;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px}
+.rt-foot ul a{display:inline-flex;align-items:center;min-height:44px;color:#F47A3A;font-weight:700}
+.rt-foot p{margin:.3rem 0}
+.rt-top a:focus-visible,.rt-foot a:focus-visible{outline:3px solid #2EE6D6;outline-offset:3px}
+</style>
+</head>
+<body class="redtail">
+<a class="mob-skip" href="#content">Skip to content</a>
+  <header class="rt-top"><div class="rt-in">
+  <a class="rt-brand" href="/"><img src="/favicon.svg" alt="" width="32" height="32"><span><b>RED</b>TAIL</span></a>
+  <ul><li><a href="/#pillars">Learn</a></li><li><a href="/#offers">Sessions</a></li><li><a href="/#tools">Tools</a></li><li><a href="/#start">Book</a></li></ul>
+</div></header>
+<main id="content">
+
+<section class="band"><div class="wrap hero">
+  <img src="redtail-court-craft-cover.jpg" alt="Redtail Court Craft cover: a low-poly cyber fox with a glowing green visor" width="1600" height="1600">
+  <div>
+    <p class="tag">&gt; decode the system_</p>
+    <h1>Court isn't magic. It's a system.</h1>
+    <p class="soft">And every system has rules you can learn. Redtail Court Craft walks you through a lawsuit step by step, from the first paper filed to the final ruling, in plain words.</p>
+    <div class="price">$97 <small>one time · lifetime access</small></div>
+    <a class="buy" href="https://buy.stripe.com/aFaeVdc9d3bM3uG9aJ3840c">Get the course</a>
+    <p class="soft" style="margin-top:12px;font-size:15px">Opens inside the MOB app after you pay.</p>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>What's inside</h2>
+  <ul class="lessons">
+    <li><i>01</i><b>The trail map</b><span>Every step of a lawsuit, start to finish.</span></li>
+    <li><i>02</i><b>Who has to prove it</b><span>The burden of proof, and how to use it.</span></li>
+    <li><i>03</i><b>Claims are chains</b><span>Break any claim into the parts that win it.</span></li>
+    <li><i>04</i><b>Knowing vs. believing</b><span>What counts as real evidence.</span></li>
+    <li><i>05</i><b>Talking to the judge</b><span>Motions, hearings, and getting it on the record.</span></li>
+    <li><i>06</i><b>Due process</b><span>Notice, the right court, and first-line defenses.</span></li>
+    <li><i>07</i><b>Building a complaint</b><span>The shape every complaint follows.</span></li>
+    <li><i>08</i><b>Answering & defense moves</b><span>Deadlines, dismissals, and your answer.</span></li>
+    <li><i>09</i><b>Discovery</b><span>Make the other side lay their cards down.</span></li>
+    <li><i>10</i><b>Before trial</b><span>Summary judgment, evidence, and trial prep.</span></li>
+  </ul>
+  <p class="soft" style="margin-top:14px">Every lesson ends with a quick check, a "Fox move" tip, and the trap to watch out for.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap tool">
+  <div>
+    <h2>Plus: your Case File tool</h2>
+    <p>Every claim is a chain. Win every link and you win the claim. Miss one and it breaks.</p>
+    <p class="soft">Map each part of your claim to the proof you have. The tool flags your weak links so you see them before the other side does.</p>
+  </div>
+  <div class="chain" aria-label="Example case file">
+    <span class="ok">✓</span> There was a contract — <span class="ok">signed copy</span><br>
+    <span class="ok">✓</span> I did my part — <span class="ok">receipts</span><br>
+    <span class="ok">✓</span> They didn't do theirs — <span class="ok">texts</span><br>
+    <span class="bad">✕</span> I lost money because of it — <span class="bad">weak link</span>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap box">
+  <h2>Move like the fox</h2>
+  <p class="soft">10 lessons. The Case File tool. Learn at your own pace, on any device.</p>
+  <div class="price">$97</div>
+  <a class="buy" href="https://buy.stripe.com/aFaeVdc9d3bM3uG9aJ3840c">Get Redtail Court Craft</a>
+  <p class="soft" style="margin-top:18px">Want help with your own case? <a class="alt" href="https://buy.stripe.com/cNifZhehl4fQ1my2Ml38407">Book a 1:1 consultation</a>.</p>
+</div></section>
+
+<section class="band cc-foot"><div class="wrap">
+  <p>Redtail Court Craft is general education about how civil courts work. It is not legal advice for your case. Rules and deadlines differ by state.</p>
+  <p><a class="alt" href="https://redtail.parallelconstructionllc.com/">&larr; Back to Redtail</a></p>
+</div></section>
+</main>
+
+  <footer class="rt-foot">
+  <ul><li><a href="https://parallelconstructionllc.com/privacy/">Privacy</a></li><li><a href="https://parallelconstructionllc.com/terms/">Terms</a></li><li><a href="https://parallelconstructionllc.com">Parallel Construction</a></li></ul>
+  <p>For learning only. Not legal, financial, medical, or mental health advice. All sales are final.</p>
+  <p>© 2026 Parallel Construction LLC · All rights reserved.</p>
+</footer>
+  <script>
+  // Header menu (opens and closes on phones)
+  (function () {
+    var t = document.querySelector('.mob-toggle'), m = document.getElementById('mob-menu');
+    if (!t || !m) return;
+    function set(open) {
+      m.classList.toggle('open', open);
+      t.setAttribute('aria-expanded', String(open));
+      t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    t.addEventListener('click', function () { set(!m.classList.contains('open')); });
+    m.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.classList.contains('open')) { set(false); t.focus(); } });
+    document.addEventListener('click', function (e) { if (m.classList.contains('open') && !m.contains(e.target) && !t.contains(e.target)) set(false); });
+  })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0D1016">
+<title>sortV - Sort your Downloads in one click | Redtail</title>
+<meta name="description" content="sortV sorts your messy Downloads folder in one click. Nothing is ever deleted, and Undo puts it all back. For Windows.">
+<meta property="og:title" content="sortV - Sort your Downloads in one click">
+<meta property="og:description" content="One click. Every file gets a bin. Nothing deleted.">
+<meta property="og:image" content="https://redtail.parallelconstructionllc.com/sortv/sortV-icon-256.png">
+<meta property="og:url" content="https://redtail.parallelconstructionllc.com/sortv/">
+<link rel="canonical" href="https://redtail.parallelconstructionllc.com/sortv/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0D1016; color: #F2F4F7; font-family: Inter, system-ui, sans-serif; line-height: 1.6; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+  .sv-top { padding: 20px 0; display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: flex; align-items: center; gap: 10px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: #F2F4F7; text-decoration: none; }
+  .logo span { color: #FF5A1F; }
+  .by { color: #8A93A6; font-size: 14px; }
+  .hero { padding: 56px 0 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; }
+  .hero-text { flex: 999 1 420px; }
+  .hero-icon { flex: 1 1 200px; display: flex; justify-content: center; }
+  .icon-box { width: 200px; height: 200px; border-radius: 44px; background: #0D1016; box-shadow: 0 0 0 1px #2A3140, 0 0 60px rgba(46,230,214,0.18); display: flex; align-items: center; justify-content: center; }
+  h1 { font-family: 'Space Grotesk', sans-serif; font-size: clamp(36px, 6vw, 56px); line-height: 1.1; margin: 0 0 16px; letter-spacing: -1px; }
+  .lead { font-size: 19px; color: #C9CFDA; margin: 0 0 28px; }
+  .cta { display: inline-block; background: #FF5A1F; color: #0D1016; font-weight: 700; font-size: 19px; padding: 16px 32px; border-radius: 14px; text-decoration: none; box-shadow: 0 0 32px rgba(255,90,31,0.3); }
+  .cta:hover { background: #ff7440; }
+  .fine { color: #8A93A6; font-size: 14px; margin-top: 12px; }
+  section { padding: 40px 0; }
+  h2 { font-family: 'Space Grotesk', sans-serif; font-size: 30px; margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .card { background: #161B24; border: 1px solid #2A3140; border-radius: 16px; padding: 22px; }
+  .card h3 { margin: 0 0 6px; font-size: 18px; }
+  .card p { margin: 0; color: #C9CFDA; font-size: 15px; }
+  .five { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; }
+  .bin { background: #161B24; border: 1px solid #2A3140; border-radius: 12px; padding: 14px 16px; }
+  .bin b { font-family: 'Space Grotesk', sans-serif; color: #FF5A1F; }
+  .bin span { display: block; color: #8A93A6; font-size: 14px; }
+  .bin.review b { color: #2EE6D6; }
+  ol.steps { padding-left: 22px; margin: 0; }
+  ol.steps li { margin-bottom: 10px; }
+  .buy { text-align: center; background: #161B24; border: 1px solid #2A3140; border-radius: 20px; padding: 40px 20px; }
+  .price { font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 700; margin: 0 0 4px; }
+  details { background: #161B24; border: 1px solid #2A3140; border-radius: 12px; padding: 14px 18px; margin-bottom: 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: #C9CFDA; margin: 10px 0 0; }
+  a { color: #2EE6D6; }
+  .sv-foot { padding: 32px 0 48px; color: #8A93A6; font-size: 13px; border-top: 1px solid #222936; margin-top: 24px; }
+
+/* ===== Shared header + footer (same on every MindOnesBusiness site) ===== */
+.mob-header { position: sticky; top: 0; z-index: 60; background: rgba(21,44,40,.96); border-bottom: 1px solid rgba(183,155,98,.35); backdrop-filter: blur(8px); }
+.mob-nav { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; width: min(1180px, 100% - 32px); margin-inline: auto; min-height: 68px; }
+.mob-brand { display: flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
+.mob-mark { width: 36px; height: 36px; border-radius: 50%; }
+.mob-word { height: 34px; width: auto; }
+.mob-menu { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; gap: 2px; }
+.mob-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px; color: #F3EFE5; font-weight: 700; font-size: .98rem; text-decoration: none; border-radius: 8px; white-space: nowrap; }
+.mob-link:hover { color: #B79B62; }
+.mob-link[aria-current="page"] { color: #B79B62; box-shadow: inset 0 -2px 0 #B79B62; border-radius: 0; }
+.mob-soon { margin-left: 6px; font-size: .62rem; letter-spacing: .08em; text-transform: uppercase; color: #B79B62; border: 1px solid #B79B62; border-radius: 999px; padding: 1px 6px; }
+.mob-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin-left: 8px; padding: 0 20px; border-radius: 999px; background: #B79B62; color: #202423; font-weight: 800; text-decoration: none; white-space: nowrap; }
+.mob-cta:hover { background: #F3EFE5; color: #202423; }
+.mob-link:focus-visible, .mob-cta:focus-visible, .mob-toggle:focus-visible, .mob-brand:focus-visible, .mob-foot-links a:focus-visible { outline: 3px solid #F3EFE5; outline-offset: 3px; }
+.mob-toggle { display: none; }
+@media (max-width: 1240px) {
+  .mob-toggle { display: inline-flex; flex-direction: column; justify-content: center; gap: 5px; width: 48px; height: 48px; padding: 0 12px; background: transparent; border: 1px solid #B79B62; border-radius: 12px; cursor: pointer; }
+  .mob-toggle span { display: block; height: 2px; background: #F3EFE5; border-radius: 2px; transition: transform .2s, opacity .2s; }
+  .mob-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .mob-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+  .mob-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .mob-menu { display: none; position: absolute; top: 100%; left: -16px; right: -16px; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 18px; background: #152C28; border-bottom: 1px solid rgba(183,155,98,.35); box-shadow: 0 16px 30px rgba(0,0,0,.45); }
+  .mob-menu.open { display: flex; }
+  .mob-menu li { width: 100%; }
+  .mob-link { display: flex; width: 100%; min-height: 50px; font-size: 1.05rem; border-bottom: 1px solid rgba(243,239,229,.12); border-radius: 0; }
+  .mob-link[aria-current="page"] { box-shadow: inset 3px 0 0 #B79B62; padding-left: 14px; }
+  .mob-cta { display: flex; width: 100%; margin: 12px 0 0; min-height: 50px; }
+}
+@media (max-width: 380px) { .mob-word { height: 28px; } .mob-mark { display: none; } }
+.mob-footer { background: #202423; border-top: 1px solid rgba(183,155,98,.35); padding: 36px 0 30px; color: #F3EFE5; text-align: center; }
+.mob-foot-wrap { width: min(1120px, 100% - 32px); margin-inline: auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.mob-foot-links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.mob-foot-links a { display: inline-flex; align-items: center; min-height: 44px; color: #B79B62; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+.mob-foot-links a:hover { color: #F3EFE5; }
+.mob-note, .mob-copy { margin: 0; font-size: .92rem; color: #d6d0c3; }
+@media (prefers-reduced-motion: reduce) { .mob-toggle span { transition: none; } }
+
+/* Shared MOB header + footer, Redtail skin */
+body.redtail .mob-header{background:rgba(13,16,22,.94);border-bottom-color:rgba(255,90,31,.45)}
+body.redtail .mob-link[aria-current="page"],body.redtail .mob-link:hover{color:#FF7440}
+body.redtail .mob-link[aria-current="page"]{box-shadow:inset 0 -2px 0 #FF5A1F}
+body.redtail .mob-cta{background:linear-gradient(135deg,#FF5A1F,#F7931A);color:#0D1016}
+body.redtail .mob-cta:hover{background:#F2F4F7}
+body.redtail .mob-toggle{border-color:#FF5A1F}
+body.redtail .mob-footer{background:#090b10;border-top-color:rgba(255,90,31,.45);margin-top:0}
+body.redtail .mob-foot-links a{color:#FF7440}
+body.redtail .mob-foot-links li{margin:0}
+@media (max-width:1240px){body.redtail .mob-menu{background:#0D1016;border-bottom-color:rgba(255,90,31,.45)}body.redtail .mob-link[aria-current="page"]{box-shadow:inset 3px 0 0 #FF5A1F}}
+.mob-skip{position:absolute;left:-999px;top:8px;background:#FF5A1F;color:#0D1016;padding:.6rem 1rem;border-radius:8px;font-weight:800;z-index:99}.mob-skip:focus{left:8px}
+</style>
+<style>
+/* Redtail header + footer (replaces the shared MOB header + footer) */
+.rt-top{position:sticky;top:0;z-index:60;background:rgba(13,16,22,.94);border-bottom:1px solid rgba(232,86,42,.45);backdrop-filter:blur(8px)}
+.rt-top .rt-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;width:min(1120px,100% - 32px);margin-inline:auto;min-height:64px}
+.rt-brand{display:flex;align-items:center;gap:10px;font-family:"Orbitron","Arial Black",system-ui,sans-serif;font-weight:900;font-size:1.1rem;letter-spacing:.08em;color:#F3EFE5;text-decoration:none}
+.rt-brand b{color:#E8562A}.rt-brand img{width:32px;height:32px}
+.rt-top ul{display:flex;flex-wrap:wrap;gap:0 18px;list-style:none;margin:0;padding:0}
+.rt-top ul a{display:inline-flex;align-items:center;min-height:44px;color:#F3EFE5;font-weight:700;text-decoration:none;font-size:.95rem}
+.rt-top ul a:hover{color:#F47A3A}
+.rt-foot{background:#090b10;border-top:1px solid rgba(232,86,42,.45);padding:2.2rem 16px;text-align:center;color:#b9bfcc;font-size:.92rem}
+.rt-foot ul{list-style:none;margin:0 0 .6rem;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:0 20px}
+.rt-foot ul a{display:inline-flex;align-items:center;min-height:44px;color:#F47A3A;font-weight:700}
+.rt-foot p{margin:.3rem 0}
+.rt-top a:focus-visible,.rt-foot a:focus-visible{outline:3px solid #2EE6D6;outline-offset:3px}
+</style>
+</head>
+<body class="redtail">
+  <a class="mob-skip" href="#content">Skip to content</a>
+  <header class="rt-top"><div class="rt-in">
+  <a class="rt-brand" href="/"><img src="/favicon.svg" alt="" width="32" height="32"><span><b>RED</b>TAIL</span></a>
+  <ul><li><a href="/#pillars">Learn</a></li><li><a href="/#offers">Sessions</a></li><li><a href="/#tools">Tools</a></li><li><a href="/#start">Book</a></li></ul>
+</div></header>
+
+<div class="wrap">
+  <div class="sv-top" id="content">
+    <a class="logo" href="./">
+      <svg width="32" height="32" viewBox="0 0 64 64" aria-hidden="true"><polygon points="6,16 12,2 24,16" fill="#FF5A1F"/><polygon points="58,16 52,2 40,16" fill="#FF5A1F"/><polygon points="6,16 58,16 32,60" fill="#FF5A1F"/><polygon points="19,23 45,23 32,47" fill="#0D1016"/><polygon points="22,27 28,27 27,31" fill="#2EE6D6"/><polygon points="42,27 36,27 37,31" fill="#2EE6D6"/></svg>
+      <b style="font-weight:700">sort<span>V</span></b>
+    </a>
+    <a class="by" href="https://redtail.parallelconstructionllc.com/">by Redtail</a>
+  </div>
+
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Your Downloads folder, sorted in one click.</h1>
+      <p class="lead">sortV puts every file and folder in its place. Nothing is ever deleted, and Undo puts it all back.</p>
+      <a class="cta" href="https://buy.stripe.com/7sYbJ1c9daEe4yK0Ed3840a">Get sortV for $5</a>
+      <p class="fine">For Windows 10 and 11. One-time payment. Instant download.</p>
+    </div>
+    <div class="hero-icon">
+      <div class="icon-box">
+        <svg width="140" height="140" viewBox="0 0 64 64" role="img" aria-label="sortV fox icon"><polygon points="6,16 12,2 24,16" fill="#FF5A1F"/><polygon points="58,16 52,2 40,16" fill="#FF5A1F"/><polygon points="6,16 58,16 32,60" fill="#FF5A1F"/><polygon points="19,23 45,23 32,47" fill="#0D1016"/><polygon points="22,27 28,27 27,31" fill="#2EE6D6"/><polygon points="42,27 36,27 37,31" fill="#2EE6D6"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Why people love it</h2>
+    <div class="grid">
+      <div class="card"><h3>One big button</h3><p>Press "Sort my Downloads." That's it. A preview shows you the plan first.</p></div>
+      <div class="card"><h3>Nothing deleted</h3><p>sortV only moves things. Every move is written down, so Undo puts it all back.</p></div>
+      <div class="card"><h3>Folders too</h3><p>Folders move in one piece, so nothing inside them breaks. Empty folders get cleaned up.</p></div>
+      <div class="card"><h3>Finds duplicates</h3><p>Exact copies and old files go to a Review drawer, so you can clear them out fast.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>The sortV Five</h2>
+    <div class="five">
+      <div class="bin"><b>I Docs</b><span>PDFs, Word, spreadsheets</span></div>
+      <div class="bin"><b>II Pictures</b><span>Photos, screenshots</span></div>
+      <div class="bin"><b>III Media</b><span>Video and music</span></div>
+      <div class="bin"><b>IV Apps</b><span>Installers and programs</span></div>
+      <div class="bin"><b>V Zips</b><span>Compressed files</span></div>
+      <div class="bin review"><b>_Review</b><span>Old, duplicates, unsure</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Double-click the sortV fox on your desktop.</li>
+      <li>Press <b>Sort my Downloads</b>.</li>
+      <li>Check the preview and press <b>Yes</b>. Done in seconds.</li>
+    </ol>
+  </section>
+
+  <section>
+    <div class="buy">
+      <p class="price">$5</p>
+      <p style="margin: 0 0 20px; color: #C9CFDA">One-time payment. Yours to keep.</p>
+      <a class="cta" href="https://buy.stripe.com/7sYbJ1c9daEe4yK0Ed3840a">Get sortV now</a>
+      <p class="fine">You'll get your download right after checkout.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="card" style="border-color: #2EE6D6;">
+      <h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; margin: 0 0 8px;">Own your installs</h3>
+      <p style="margin: 0 0 12px;">sortV comes straight from us, not an app store. That's on purpose. Indie tools, direct from the developer, no middleman. For Android, that means installing an app yourself, so we made a free guide: how to open the gate for apps you trust, what the warnings mean, and how to lock your phone back down after.</p>
+      <p style="margin: 0 0 16px; color: #8A93A6; font-size: 15px;">sortV for Android is on the way. Get your phone ready now.</p>
+      <a href="/own-your-installs/" style="display: inline-block; border: 1px solid #2EE6D6; color: #2EE6D6; font-weight: 700; padding: 12px 22px; border-radius: 12px; text-decoration: none;">Read the free guide</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Does it work on Mac or phones?</summary><p>Not yet. sortV is for Windows 10 and 11.</p></details>
+    <details><summary>Will it delete my files?</summary><p>Never. It only moves files into a Sorted folder and keeps a receipt of every move. Undo puts everything back.</p></details>
+    <details><summary>Windows showed a blue warning box. Is that okay?</summary><p>Yes. Windows shows that for new apps. Click "More info," then "Run anyway."</p></details>
+    <details><summary>What if I need help?</summary><p>Email <a href="mailto:redtail@parallelconstructionllc.com">redtail@parallelconstructionllc.com</a>.</p></details>
+  </section>
+
+  <p class="sv-foot">sortV is a Redtail tool.</p>
+</div>
+  <footer class="rt-foot">
+  <ul><li><a href="https://parallelconstructionllc.com/privacy/">Privacy</a></li><li><a href="https://parallelconstructionllc.com/terms/">Terms</a></li><li><a href="https://parallelconstructionllc.com">Parallel Construction</a></li></ul>
+  <p>For learning only. Not legal, financial, medical, or mental health advice. All sales are final.</p>
+  <p>© 2026 Parallel Construction LLC · All rights reserved.</p>
+</footer>
+  <script>
+  // Header menu (opens and closes on phones)
+  (function () {
+    var t = document.querySelector('.mob-toggle'), m = document.getElementById('mob-menu');
+    if (!t || !m) return;
+    function set(open) {
+      m.classList.toggle('open', open);
+      t.setAttribute('aria-expanded', String(open));
+      t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    t.addEventListener('click', function () { set(!m.classList.contains('open')); });
+    m.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { set(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.classList.contains('open')) { set(false); t.focus(); } });
+    document.addEventListener('click', function (e) { if (m.classList.contains('open') && !m.contains(e.target) && !t.contains(e.target)) set(false); });
+  })();
+  </script>
+</body>
+</html>
