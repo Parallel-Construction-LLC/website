@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel Construction LLC</title>
+<meta name="claude:search" content="A simple showcase website for a small contracting and consulting company. Visitors see small home repair and flooring services, how the work goes, and how to get a quote. Clean white page with a blackletter wordmark, black and orange colors and a framed house drawing. Like a small business landing page.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: steady, honest tradesman — old-world craft, plain words
+   IDEA: the logo itself — blackletter "Parallel" with the orange double L
+   PICTURE: a house frame on black with two orange parallel beams
+   COLOUR and TYPE: white, black, logo orange #E8890C; UnifrakturCook + Montserrat
+   LAYOUT: orange tape rule, wordmark nav, big headline, cards on one baseline */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#ffffff;--ink:#111111;--mute:#4a4f55;--blue:#c46f00;--tape:#E8890C;--line:#e2e2e2;--card:#fafafa}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+a{color:var(--blue)}.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--ink);color:var(--bg)}.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.tape{height:14px;background:var(--tape) repeating-linear-gradient(90deg,transparent 0 23px,#14181b 23px 25px);background-size:25px 100%}
+nav{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;max-width:1240px;margin:auto;padding:16px max(5vw,16px)}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none;color:var(--ink)}
+.logo .bl{font-family:UnifrakturCook,serif;font-size:34px}.logo .bl i{font-style:normal;color:var(--tape)}
+.logo .sub{font-weight:800;font-size:10.5px;letter-spacing:.02em;margin-top:2px}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 20px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-block;padding:10px 0}
+</style>
+<div class="tape" aria-hidden="true"></div>
+<nav>
+  <a class="logo" href="#top" aria-label="Parallel Construction LLC"><span class="bl">Para<i>ll</i>el</span><span class="sub">CONSTRUCTION LLC</span></a>
+  <ul>
+    <li><a href="#contracting">Contracting</a></li>
+        <li><a href="#how">How we work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,60px)}.hero h1 em{font-style:normal;color:var(--tape)}
+.hero p{font-size:19px;color:var(--mute);max-width:34ch;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.motto{font-family:UnifrakturCook,serif;font-size:clamp(24px,3vw,30px);color:var(--tape);margin:-8px 0 24px;line-height:1.1}
+.fig{position:relative;min-height:340px;border-radius:10px;overflow:hidden;background:#fff;border:2px solid #111}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{display:inline-block;background:var(--tape);color:#111;font-weight:700;font-size:14px;padding:4px 10px;border-radius:4px;margin-bottom:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.fig{min-height:260px}}
+</style>
+<header class="band" id="top"><div class="wrap hero">
+  <div>
+    <span class="tag">Badlands &amp; Black Hills</span>
+    <h1>Small jobs done right. <em>Big ideas built to last.</em></h1>
+    <p>We fix floors, walls and the little things around your home or rental. Fair prices, clean work, straight answers.</p>
+    <p class="motto">When you know, you know.</p>
+    <div class="cta"><a class="btn" href="#contact">Get a free quote</a><a class="btn alt" href="#contracting">See services</a></div>
+  </div>
+  <div class="fig" aria-label="Blueprint drawing of a house frame">
+    <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMid slice">
+      <defs><pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#111" stroke-opacity=".08"/></pattern></defs>
+      <rect width="600" height="420" fill="url(#g)"/>
+      <g fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round">
+        <path d="M120 340V190L300 80L480 190V340Z" stroke-opacity=".9"/>
+        <path d="M150 340V200M190 340V176M230 340V152M270 340V128M330 340V128M370 340V152M410 340V176M450 340V200" stroke-opacity=".45" stroke-width="2"/>
+        <rect x="255" y="250" width="90" height="90" stroke-opacity=".9"/>
+        <path d="M90 340H510" stroke-width="4"/>
+      </g>
+      <g stroke="#E8890C" stroke-width="10" stroke-linecap="round"><path d="M150 214L300 122L450 214"/><path d="M150 244L300 152L450 244" stroke-opacity=".75"/></g>
+      <g fill="#111" font-family="Montserrat,sans-serif" font-size="15" opacity=".8">
+        <path d="M120 372H480M120 364V380M480 364V380" stroke="#111" stroke-width="1.5"/>
+        <text x="300" y="404" text-anchor="middle" font-family="UnifrakturCook,serif" font-size="24">Built true. Built parallel.</text>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.alt-bg{background:var(--card);border-block:1px solid var(--line)}
+.sec h2{font-size:clamp(30px,4vw,44px);margin-bottom:10px}
+.lead{color:var(--mute);max-width:60ch;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}.card p{margin:0;color:var(--mute);font-size:16px}
+.note{margin-top:22px;font-size:15px;color:var(--mute)}
+.soon{display:inline-block;font-size:13px;font-weight:700;color:#111;background:var(--tape);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+</style>
+<section class="band alt-bg sec" id="contracting"><div class="wrap">
+  <h2>Contracting</h2>
+  <p class="lead">Small home and rental jobs across the Badlands and Black Hills area. Every job is $3,999 or less, so we stay quick, simple and fair.</p>
+  <div class="cards">
+    <div class="card"><h3>Flooring</h3><p>Vinyl plank, laminate, tile and trim. Old floors out, new floors in.</p></div>
+    <div class="card"><h3>Drywall &amp; paint</h3><p>Patch holes, tape, mud and paint. Rooms that look new again.</p></div>
+    <div class="card"><h3>Countertops</h3><p>Swap out worn tops in kitchens and baths.</p></div>
+    <div class="card"><h3>Handyman fixes</h3><p>Small plumbing, doors, fixtures and rental turnovers.</p></div>
+  </div>
+  <p class="note">Need something bigger? Ask anyway. If it's not a fit, we'll tell you straight.</p>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:16px}
+.steps li::before{content:counter(s);display:block;font-family:UnifrakturCook,serif;font-size:40px;line-height:1;color:var(--tape);margin-bottom:8px}
+.steps h3{font-size:20px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:16px}
+.consult{margin-top:40px;padding:22px 24px;border:1px solid var(--line);border-left:4px solid var(--tape);border-radius:6px;background:var(--card)}
+.consult h3{font-size:20px;margin-bottom:6px}.consult p{margin:0;color:var(--mute)}
+</style>
+<section class="band sec" id="how"><div class="wrap">
+  <h2>How we work</h2>
+  <p class="lead">Simple from start to finish.</p>
+  <ol class="steps">
+    <li><h3>Reach out</h3><p>Call, text or email. Send a few photos of the job.</p></li>
+    <li><h3>Get a quote</h3><p>A clear, written price before any work starts.</p></li>
+    <li><h3>We get it done</h3><p>Clean work, on time, and we leave the place tidy.</p></li>
+  </ol>
+  <div class="consult" id="consulting">
+    <h3>Consulting services</h3>
+    <p>Parallel Construction LLC also offers professional consulting services. Please reach out to discuss your needs.</p>
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.box{border:2px solid var(--ink);border-radius:10px;padding:24px}
+.box dt{font-weight:700;margin-top:12px}.box dt:first-child{margin-top:0}.box dd{margin:2px 0 0}
+@media(max-width:760px){.contact{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .quiet{color:var(--mute);text-decoration:none;font-size:13px}footer .quiet:hover{color:var(--tape)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band alt-bg sec" id="contact"><div class="wrap contact">
+  <div>
+    <h2>Let's talk</h2>
+    <p class="lead">Tell us what you need. Send a few photos for a faster quote. We answer most messages the same day.</p>
+  </div>
+  <dl class="box">
+    <dt>Email</dt><dd><a href="mailto:admin@parallelconstructionllc.com">admin@parallelconstructionllc.com</a></dd>
+    <dt>Call or text</dt><dd><a href="tel:+17272660271">727-266-0271</a></dd>
+    <dt>Service area</dt><dd>Badlands and Black Hills area</dd>
+  </dl>
+</div></section>
+
+<style>
+.rt-card{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 28px;align-items:center;max-width:820px;border:1px solid var(--line);border-radius:10px;padding:24px}
+.rt-card .q{margin:0 0 4px;color:var(--mute);font-size:15px}.rt-card h3{font-size:22px;margin-bottom:6px}.rt-card p{margin:0;color:var(--mute)}
+.rt-card a{font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--tape);padding:10px 0 2px;white-space:nowrap}
+@media(max-width:600px){.rt-card{grid-template-columns:1fr}}
+</style>
+<section class="band" aria-label="Redtail"><div class="wrap">
+  <div class="rt-card">
+    <div><p class="q">Want to learn about law or Bitcoin?</p><h3>Visit Redtail</h3><p>Our law and Bitcoin lessons have their own home. Redtail is its own project.</p></div>
+    <a href="https://redtail.parallelconstructionllc.com">Go to Redtail →</a>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <span>© 2026 Parallel Construction LLC. All rights reserved. When you know, you know. <a class="quiet" href="https://www.tiktok.com/tag/wwjq">#WWJQ</a></span>
+  <span><a class="quiet" href="/privacy/">Privacy</a> · <a class="quiet" href="/terms/">Terms</a></span>
+</div></footer>
+</body>
+</html>
